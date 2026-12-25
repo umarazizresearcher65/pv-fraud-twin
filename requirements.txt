@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+matplotlib
+lightgbm
+pgeocode
+requests
+openpyxl

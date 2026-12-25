@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Label-free detection of PV generation fraud (pv-fraud-twin)"
+authors:
+  - family-names: Ahmed
+    given-names: Umer Aziz
+    affiliation: "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Islamabad, Pakistan"
+license: MIT
+date-released: 2026-12-26
+preferred-citation:
+  type: article
+  title: "Label-Free, Collusion-Robust and Explainable Detection of Photovoltaic Generation Fraud Using a Neighbour-Referenced Quantile Twin and Conformal Sequential Testing"
+  authors:
+    - family-names: Ahmed
+      given-names: Umer Aziz
+  year: 2026
